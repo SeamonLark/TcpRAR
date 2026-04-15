@@ -1,0 +1,18 @@
+<connector xmlns="https://jakarta.ee/xml/ns/jakartaee" version="2.1">
+  <resourceadapter>
+    <resourceadapter-class>eu.axasoft.tcpjcaapi.inbound.TcpResourceAdapter</resourceadapter-class>
+    <inbound-resourceadapter>
+      <messageadapter>
+        <messagelistener>
+          <messagelistener-type>eu.axasoft.tcpjcaapi.inbound.TcpRequestResponseListener</messagelistener-type>
+          <activationspec>
+            <activationspec-class>eu.axasoft.tcpjcaapi.inbound.TcpActivationSpec</activationspec-class>
+            <required-config-property>
+              <config-property-name>port</config-property-name>
+            </required-config-property>
+          </activationspec>
+        </messagelistener>
+      </messageadapter>
+    </inbound-resourceadapter>
+  </resourceadapter>
+</connector>
